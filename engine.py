@@ -81,9 +81,10 @@ def generate_demographics_payload():
         if not options:
             continue
 
-        # Nếu là câu hỏi chọn nhiều đáp án (Checkbox)
+               # Nếu là câu hỏi chọn nhiều đáp án (Checkbox)
         if is_checkbox:
-            k = random.randint(1, min(3, len(options)))
+            max_sel = rules.get("max_select", 3)
+            k = random.randint(1, min(max_sel, len(options)))
             if weights and len(weights) == len(options):
                 p = np.array(weights, dtype=float) / np.sum(weights)
                 chosen = list(np.random.choice(options, size=k, replace=False, p=p))
