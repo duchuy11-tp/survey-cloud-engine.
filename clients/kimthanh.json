@@ -1,0 +1,541 @@
+{
+  "client_name": "xemaydien_hiephoa_quangninh",
+  "page_history": "0,1,2,3,4,5,6,7,8,9,10",
+  "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSfNHdRkKKa0Qo-QcLhL-NK1FezC5g4kCmTY45Nudty-jZf5gA/formResponse",
+  "likert_labels": {
+    "1": "1 - Hoàn toàn không đồng ý",
+    "2": "2 - Không đồng ý",
+    "3": "3 - Phân vân / Trung lập",
+    "4": "4 - Đồng ý",
+    "5": "5 - Hoàn toàn đồng ý"
+  },
+  "demographics": {
+    "entry.1275711077": {
+      "comment": "Câu S1: Sinh sống tại phường Hiệp Hòa >= 6 tháng (100% Rồi)",
+      "options": [
+        "Rồi (Tiếp tục)",
+        "Chưa (Kết thúc phiếu)"
+      ],
+      "weights": [100, 0],
+      "is_checkbox": false
+    },
+    "entry.1688256001": {
+      "comment": "Câu S2: Khu vực sinh sống (Phân bổ đều 4 khu vực cũ, 0% Nơi khác)",
+      "options": [
+        "Khu vực Cộng Hòa cũ",
+        "Khu vực Sông Khoai 1 cũ",
+        "Khu vực Sông Khoai 2 cũ",
+        "Khu vực Hiệp Hòa cũ",
+        "Nơi khác (Không thuộc phường Hiệp Hòa -> Kết thúc phiếu)"
+      ],
+      "weights": [25, 25, 25, 25, 0],
+      "is_checkbox": false
+    },
+    "entry.1362526482": {
+      "comment": "Câu S3: Đủ 18 tuổi trở lên (100% Rồi)",
+      "options": [
+        "Rồi",
+        "Chưa"
+      ],
+      "weights": [100, 0],
+      "is_checkbox": false
+    },
+    "entry.1095895601": {
+      "comment": "Câu S4: Đối tượng sử dụng / quyết định mua xe (tăng nhóm quyết định cho gia đình)",
+      "options": [
+        "Đang trực tiếp sử dụng xe máy xăng để đi lại hàng ngày",
+        "Không tự lái xe nhưng là người tham gia quyết định mua xe máy cho gia đình",
+        "Không thuộc 2 trường hợp trên"
+      ],
+      "weights": [72, 28, 0],
+      "is_checkbox": false
+    },
+    "entry.737066222": {
+      "comment": "Câu S5: Phương tiện đi lại chính (khu vực nhiều xe máy điện và ô tô)",
+      "options": [
+        "Xe máy xăng",
+        "Xe máy điện",
+        "Ô tô cá nhân",
+        "Xe buýt / Phương tiện công cộng",
+        "Xe đạp / Đi bộ"
+      ],
+      "weights": [54, 24, 18, 2, 2],
+      "is_checkbox": false
+    },
+    "entry.2015797656": {
+      "comment": "Câu 1: Giới tính",
+      "options": [
+        "Nam",
+        "Nữ",
+        "Khác"
+      ],
+      "weights": [51, 48, 1],
+      "is_checkbox": false
+    },
+    "entry.916525914": {
+      "comment": "Câu 2: Độ tuổi (0% Dưới 18 tuổi để khớp S3)",
+      "options": [
+        "18 – 24 tuổi",
+        "25 – 34 tuổi",
+        "35 – 44 tuổi",
+        "45 – 54 tuổi",
+        "Từ 55 tuổi trở lên",
+        "Dưới 18 tuổi"
+      ],
+      "weights": [16, 30, 28, 17, 9, 0],
+      "is_checkbox": false
+    },
+    "entry.2114033075": {
+      "comment": "Câu 3: Trình độ học vấn cao nhất",
+      "options": [
+        "Dưới THPT",
+        "THPT",
+        "Trung cấp / Cao đẳng",
+        "Đại học",
+        "Sau Đại học"
+      ],
+      "weights": [10, 28, 28, 29, 5],
+      "is_checkbox": false
+    },
+    "entry.1500772254": {
+      "comment": "Câu 4: Nghề nghiệp chính",
+      "options": [
+        "Công nhân / Lao động KCN",
+        "Nông - Lâm - Ngư nghiệp",
+        "Kinh doanh / Buôn bán / Dịch vụ",
+        "Cán bộ, công chức, viên chức",
+        "Học sinh / Sinh viên",
+        "Lao động tự do",
+        "Hưu trí / Nội trợ"
+      ],
+      "weights": [28, 10, 24, 14, 7, 11, 6],
+      "is_checkbox": false
+    },
+    "entry.1513577953": {
+      "comment": "Câu 5: Thu nhập bình quân hộ gia đình (dịch lên nhóm khá, có ô tô)",
+      "options": [
+        "Dưới 10 triệu VNĐ",
+        "Từ 10 - 20 triệu VNĐ",
+        "Từ 20 - 30 triệu VNĐ",
+        "Trên 30 triệu VNĐ"
+      ],
+      "weights": [10, 38, 34, 18],
+      "is_checkbox": false
+    },
+    "entry.206798298": {
+      "comment": "Câu 6: Số lượng xe máy hiện có",
+      "options": [
+        "1 chiếc",
+        "2 chiếc",
+        "3 chiếc",
+        "Từ 4 chiếc trở lên"
+      ],
+      "weights": [16, 48, 26, 10],
+      "is_checkbox": false
+    },
+    "entry.195647201": {
+      "comment": "Câu 7: Người quyết định chính mua phương tiện",
+      "options": [
+        "Bản thân tôi",
+        "Vợ / Chồng",
+        "Bố mẹ",
+        "Cả gia đình cùng bàn bạc thống nhất"
+      ],
+      "weights": [38, 16, 9, 37],
+      "is_checkbox": false
+    },
+    "entry.1427689340": {
+      "comment": "Câu 8: Điều kiện cắm sạc điện tại nơi ở (tỷ lệ nhà riêng cắm sạc cao)",
+      "options": [
+        "Có, nhà riêng có thể cắm sạc dễ dàng trong nhà hoặc ngoài sân",
+        "Có, ở nhà trọ/chung cư nhưng có ổ cắm sạc chung",
+        "Không có chỗ cắm sạc thuận tiện",
+        "Chưa rõ"
+      ],
+      "weights": [70, 16, 10, 4],
+      "is_checkbox": false
+    },
+    "entry.894265421": {
+      "comment": "Câu 9: Loại xe máy xăng đang sử dụng (xe tay ga nhiều hơn)",
+      "options": [
+        "Xe số (Wave, Sirius...)",
+        "Xe tay ga (Vision, Lead, SH...)",
+        "Xe côn tay (Exciter, Winner...)"
+      ],
+      "weights": [36, 56, 8],
+      "is_checkbox": false
+    },
+    "entry.1353053264": {
+      "comment": "Câu 10: Thời gian sử dụng xe máy xăng hiện tại",
+      "options": [
+        "Dưới 3 năm",
+        "Từ 3 - 6 năm",
+        "Từ trên 6 - 10 năm",
+        "Trên 10 năm"
+      ],
+      "weights": [24, 38, 27, 11],
+      "is_checkbox": false
+    },
+    "entry.1532422640": {
+      "comment": "Câu 11: Quãng đường di chuyển trung bình mỗi ngày",
+      "options": [
+        "Dưới 5 km",
+        "Từ 5 - 10 km",
+        "Từ 10 - 20 km",
+        "Từ 20 - 40 km",
+        "Trên 40 km"
+      ],
+      "weights": [15, 35, 32, 13, 5],
+      "is_checkbox": false
+    },
+    "entry.1504384820": {
+      "comment": "Câu 12: Mục đích đi lại (Checkbox tối đa 2 đáp án)",
+      "options": [
+        "Đi làm / Đến KCN",
+        "Đi học",
+        "Chở hàng hóa / Buôn bán",
+        "Việc gia đình (đi chợ, đưa đón con...)",
+        "Đi chơi / Giải trí / Gặp gỡ bạn bè"
+      ],
+      "weights": [48, 11, 16, 38, 20],
+      "is_checkbox": true,
+      "max_select": 2
+    },
+    "entry.1376529324": {
+      "comment": "Câu 13: Chi phí tiền xăng mỗi tháng",
+      "options": [
+        "Dưới 300.000 VNĐ",
+        "Từ 300.000 - 600.000 VNĐ",
+        "Từ 600.000 - 1.000.000 VNĐ",
+        "Từ 1.000.000 - 1.500.000 VNĐ",
+        "Trên 1.500.000 VNĐ"
+      ],
+      "weights": [18, 42, 26, 10, 4],
+      "is_checkbox": false
+    },
+    "entry.1372932648": {
+      "comment": "Câu 14: Loại nhiên liệu thường đổ nhất",
+      "options": [
+        "Xăng RON 95",
+        "Xăng sinh học E5 RON 92",
+        "Xăng sinh học E10",
+        "Không để ý"
+      ],
+      "weights": [58, 20, 12, 10],
+      "is_checkbox": false
+    },
+    "entry.1487732485": {
+      "comment": "Câu 15: Mức độ biết đến xăng sinh học E10",
+      "options": [
+        "Chưa từng nghe",
+        "Có nghe nhưng chưa rõ",
+        "Biết tương đối",
+        "Biết rõ"
+      ],
+      "weights": [12, 36, 37, 15],
+      "is_checkbox": false
+    },
+    "entry.914414286": {
+      "comment": "Câu 16: Kiểm tra hiểu biết tỷ lệ ethanol của xăng E10 (Đúng = Khoảng 10%)",
+      "options": [
+        "Khoảng 5%",
+        "Khoảng 10%",
+        "Khoảng 20%",
+        "Không biết"
+      ],
+      "weights": [9, 60, 6, 25],
+      "is_checkbox": false
+    },
+    "entry.1296569586": {
+      "comment": "Câu 17: Tự đánh giá mức độ am hiểu xe máy điện (khu vực dùng nhiều nên hiểu rõ hơn)",
+      "options": [
+        "Chưa biết gì",
+        "Biết sơ qua",
+        "Biết tương đối",
+        "Biết rõ"
+      ],
+      "weights": [4, 24, 48, 24],
+      "is_checkbox": false
+    },
+    "entry.502431484": {
+      "comment": "Câu 18: Kiểm tra hiểu biết đơn vị đo điện sạc (Đúng = kWh)",
+      "options": [
+        "Số điện (kWh - Kilowatt giờ)",
+        "Lít",
+        "Kilomet",
+        "Không biết"
+      ],
+      "weights": [90, 1, 1, 8],
+      "is_checkbox": false
+    },
+    "entry.1105600349": {
+      "comment": "Câu 19: Trải nghiệm thực tế với xe máy điện (tăng mạnh nhóm lái thử & đang sử dụng)",
+      "options": [
+        "Chưa từng tiếp xúc",
+        "Chỉ nhìn thấy hoặc nghe quảng cáo",
+        "Đã từng ngồi sau hoặc lái thử",
+        "Đã và đang sử dụng thường xuyên"
+      ],
+      "weights": [6, 24, 44, 26],
+      "is_checkbox": false
+    },
+    "entry.549548788": {
+      "comment": "Câu 20: Kênh thông tin tiếp cận (Checkbox, 0% Chưa tiếp cận)",
+      "options": [
+        "Mạng xã hội (Facebook, Zalo, TikTok...)",
+        "Truyền hình, báo chí",
+        "Bạn bè, người thân giới thiệu",
+        "Cửa hàng, đại lý xe",
+        "Tuyên truyền của chính quyền địa phương / Đoàn thể",
+        "Chưa tiếp cận"
+      ],
+      "weights": [66, 32, 52, 26, 18, 0],
+      "is_checkbox": true,
+      "max_select": 3
+    },
+    "entry.604104476": {
+      "comment": "Câu 21: Gia đình / bạn bè / hàng xóm đã có ai dùng xe máy điện chưa (88% Đã có)",
+      "options": [
+        "Đã có người dùng",
+        "Chưa có ai",
+        "Không rõ"
+      ],
+      "weights": [88, 7, 5],
+      "is_checkbox": false
+    },
+    "entry.1858375874": {
+      "comment": "Câu 22: Kế hoạch mua mới / thay thế xe máy trong 12 tháng tới",
+      "options": [
+        "Có, dự định mua xe máy xăng",
+        "Có, dự định mua xe máy điện",
+        "Có mua xe nhưng chưa quyết định loại xe",
+        "Không có kế hoạch mua xe"
+      ],
+      "weights": [13, 38, 23, 26],
+      "is_checkbox": false
+    },
+    "entry.1258688423": {
+      "comment": "KT1: Câu kiểm tra chú ý - Bắt buộc 100% mức 3",
+      "options": [
+        "1 - Hoàn toàn không đồng ý",
+        "2 - Không đồng ý",
+        "3 - Phân vân / Trung lập",
+        "4 - Đồng ý",
+        "5 - Hoàn toàn đồng ý"
+      ],
+      "weights": [0, 0, 100, 0, 0],
+      "is_checkbox": false
+    },
+    "entry.289160545": {
+      "comment": "KT2: Câu kiểm tra chú ý - Bắt buộc 100% mức 5",
+      "options": [
+        "1 - Hoàn toàn không đồng ý",
+        "2 - Không đồng ý",
+        "3 - Phân vân / Trung lập",
+        "4 - Đồng ý",
+        "5 - Hoàn toàn đồng ý"
+      ],
+      "weights": [0, 0, 0, 0, 100],
+      "is_checkbox": false
+    },
+    "entry.1884922151": {
+      "comment": "Kịch bản 1: Môi trường vs Chi phí & Trợ giá 30%",
+      "options": [
+        "Đồng ý đổi xe xăng cũ lấy xe máy điện ngay",
+        "Chỉ đổi nếu xe máy điện được bảo hành pin miễn phí ít nhất 3 năm",
+        "Vẫn giữ lại xe máy xăng cũ để đi",
+        "Phân vân / Chưa quyết định"
+      ],
+      "weights": [38, 40, 12, 10],
+      "is_checkbox": false
+    },
+    "entry.412920215": {
+      "comment": "Kịch bản 2: Môi trường vs Tốc độ sạc & Thời gian",
+      "options": [
+        "Sẵn sàng chủ động cắm sạc qua đêm tại nhà để tiết kiệm chi phí nhiên liệu",
+        "Chỉ chọn xe điện nếu trạm sạc nhanh công cộng phủ khắp các khu phố Hiệp Hòa",
+        "Vẫn chọn xe máy xăng vì đổ xăng chỉ mất 2 phút tiện lợi hơn",
+        "Phân vân / Chưa quyết định"
+      ],
+      "weights": [42, 35, 14, 9],
+      "is_checkbox": false
+    },
+    "entry.248993026": {
+      "comment": "Kịch bản 3: Môi trường vs Áp lực chính sách hạn chế xe xăng",
+      "options": [
+        "Chủ động mua xe máy điện ngay từ bây giờ để thích ứng sớm",
+        "Chờ đến khi chính sách bắt buộc áp dụng mới tiến hành đổi xe",
+        "Chuyển sang đi xe buýt / xe khách hoặc phương tiện khác chứ không mua xe điện",
+        "Tiếp tục đi xe xăng tại các khu vực không bị cấm"
+      ],
+      "weights": [34, 45, 7, 14],
+      "is_checkbox": false
+    },
+    "entry.465455948": {
+      "comment": "Câu 23: Rào cản lớn nhất (Checkbox tối đa 2 đáp án)",
+      "options": [
+        "Giá mua xe ban đầu quá cao",
+        "Lo ngại về pin (độ bền ngắn, chi phí thay pin đắt đỏ)",
+        "Thiếu trạm sạc công cộng và điểm đổi pin ở phường Hiệp Hòa",
+        "Thiếu cửa hàng bảo hành, sửa chữa chuyên nghiệp tại địa phương",
+        "Lo ngại nguy cơ cháy nổ pin và không an toàn khi đường ngập nước",
+        "Quãng đường di chuyển sau 1 lần sạc chưa đáp ứng nhu cầu xa",
+        "Xe máy xăng hiện tại vẫn hoạt động tốt, chưa có nhu cầu đổi",
+        "Không gặp khó khăn gì, sẵn sàng chuyển đổi ngay"
+      ],
+      "weights": [28, 46, 44, 20, 32, 26, 20, 10],
+      "is_checkbox": true,
+      "max_select": 2
+    },
+    "entry.682784019": {
+      "comment": "Câu 24: Mức giá chấp nhận chi trả (dịch lên phân khúc 15-35 triệu)",
+      "options": [
+        "Dưới 15 triệu VNĐ",
+        "Từ 15 đến 25 triệu VNĐ",
+        "Từ trên 25 đến 35 triệu VNĐ",
+        "Trên 35 triệu VNĐ",
+        "Chưa xác định"
+      ],
+      "weights": [12, 46, 30, 7, 5],
+      "is_checkbox": false
+    },
+    "entry.973514151": {
+      "comment": "Câu 25: Giải pháp hỗ trợ (Checkbox tối đa 3 đáp án)",
+      "options": [
+        "Trợ giá mua xe hoặc hỗ trợ lãi suất vay trả góp 0%",
+        "Chương trình 'Thu cũ đổi mới' (Đổi xe xăng cũ lấy voucher ưu đãi mua xe điện)",
+        "Lắp đặt thêm các trạm sạc nhanh công cộng tại các khu vực dân cư, chợ, trung tâm phường Hiệp Hòa",
+        "Tăng thời gian bảo hành pin/ắc quy (từ 3 - 5 năm trở lên)",
+        "Tổ chức các ngày hội trải nghiệm, lái thử xe điện và tư vấn kỹ thuật miễn phí tại địa phương",
+        "Miễn/giảm phí gửi xe công cộng, phí bảo trì đường bộ đối với xe máy điện",
+        "Đẩy mạnh truyền thông nâng cao nhận thức về ô nhiễm khí thải giao thông"
+      ],
+      "weights": [46, 50, 58, 46, 20, 24, 18],
+      "is_checkbox": true,
+      "max_select": 3
+    }
+  },
+  "independent_vars": {
+    "TD": {
+      "name": "Thái độ đối với xe máy điện (H1+)",
+      "entries": [
+        "entry.1848542336",
+        "entry.76641577",
+        "entry.1104231799",
+        "entry.518414246"
+      ],
+      "mean": 3.95,
+      "sd": 0.44,
+      "beta": 0.34
+    },
+    "CM": {
+      "name": "Chuẩn chủ quan (H2+)",
+      "entries": [
+        "entry.568959467",
+        "entry.1319906731",
+        "entry.1719794263",
+        "entry.1996912536"
+      ],
+      "mean": 3.85,
+      "sd": 0.45,
+      "beta": 0.28
+    },
+    "KS": {
+      "name": "Kiểm soát hành vi cảm nhận (H3+)",
+      "entries": [
+        "entry.1838484495",
+        "entry.50294120",
+        "entry.1383868933",
+        "entry.829995112"
+      ],
+      "mean": 3.82,
+      "sd": 0.45,
+      "beta": 0.28
+    },
+    "NT": {
+      "name": "Nhận thức về môi trường (H4+)",
+      "entries": [
+        "entry.491704090",
+        "entry.616287476",
+        "entry.235325567",
+        "entry.1265717337"
+      ],
+      "mean": 3.94,
+      "sd": 0.44,
+      "beta": 0.30
+    },
+    "GC": {
+      "name": "Chi phí cảm nhận cao (H5-)",
+      "entries": [
+        "entry.1017745397",
+        "entry.829292522",
+        "entry.1105292495",
+        "entry.1234450831"
+      ],
+      "mean": 3.28,
+      "sd": 0.46,
+      "beta": -0.30
+    },
+    "HT": {
+      "name": "Hạ tầng và dịch vụ (H6+)",
+      "entries": [
+        "entry.1401373555",
+        "entry.1171171219",
+        "entry.1249936215",
+        "entry.729632158"
+      ],
+      "mean": 3.48,
+      "sd": 0.46,
+      "beta": 0.28
+    },
+    "HL": {
+      "name": "Hiệu năng cảm nhận (H7+)",
+      "entries": [
+        "entry.758574743",
+        "entry.1810638934",
+        "entry.1133546184",
+        "entry.1082702375"
+      ],
+      "mean": 3.72,
+      "sd": 0.45,
+      "beta": 0.26
+    },
+    "RR": {
+      "name": "Rủi ro cảm nhận (H8-)",
+      "entries": [
+        "entry.298833179",
+        "entry.488878848",
+        "entry.1417746718",
+        "entry.289563059"
+      ],
+      "mean": 3.22,
+      "sd": 0.46,
+      "beta": -0.28
+    },
+    "CS": {
+      "name": "Chính sách và thông tin (H9+)",
+      "entries": [
+        "entry.782379478",
+        "entry.1143514895",
+        "entry.1778404213",
+        "entry.1453727381"
+      ],
+      "mean": 3.76,
+      "sd": 0.45,
+      "beta": 0.32
+    }
+  },
+  "dependent_var": {
+    "YD": {
+      "name": "Ý định chuyển đổi phương tiện",
+      "entries": [
+        "entry.298546697",
+        "entry.481034015",
+        "entry.1095748144",
+        "entry.1105969131"
+      ],
+      "mean": 3.78,
+      "sd": 0.36
+    }
+  }
+}
