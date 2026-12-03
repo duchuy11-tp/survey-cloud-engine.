@@ -1,0 +1,222 @@
+{
+  "client_name": "genz_fwa_tphcm",
+  "page_history": "0,1,2,3,4,5,6,7,8",
+  "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSc6cxIIdLQT01w5OTmNMOgxkxUqOUQzzSjEDKJJqjElQZxUHA/formResponse",
+  "likert_labels": {
+    "1": "1",
+    "2": "2",
+    "3": "3",
+    "4": "4",
+    "5": "5"
+  },
+  "demographics": {
+    "entry.1517856780": {
+      "comment": "Sàng lọc 1/3: Thế hệ Z (1997-2008, đủ 18+)",
+      "options": ["Có", "Không"],
+      "weights": [100, 0],
+      "is_checkbox": false
+    },
+    "entry.1610813438": {
+      "comment": "Sàng lọc 2/3: Hiện đang có việc làm",
+      "options": ["Có", "Không"],
+      "weights": [100, 0],
+      "is_checkbox": false
+    },
+    "entry.1776873648": {
+      "comment": "Sàng lọc 3/3: Đang trực tiếp làm việc tại TP.HCM",
+      "options": ["Có", "Không"],
+      "weights": [100, 0],
+      "is_checkbox": false
+    },
+    "entry.1661553023": {
+      "comment": "Câu kiểm tra chú ý (nằm trong Phần 2 WA) - Bắt buộc 100% chọn ô số 4",
+      "options": ["1", "2", "3", "4", "5"],
+      "weights": [0, 0, 0, 100, 0],
+      "is_checkbox": false
+    },
+    "entry.126788818": {
+      "comment": "Giới tính",
+      "options": [
+        "Nam",
+        "Nữ",
+        "Khác / Không muốn trả lời"
+      ],
+      "weights": [44, 54, 2],
+      "is_checkbox": false
+    },
+    "entry.1353558157": {
+      "comment": "Tình trạng làm việc hiện tại",
+      "options": [
+        "Làm việc toàn thời gian",
+        "Làm việc bán thời gian",
+        "Thực tập sinh",
+        "Freelance"
+      ],
+      "weights": [72, 12, 10, 6],
+      "is_checkbox": false
+    },
+    "entry.895253540": {
+      "comment": "Ngành nghề / Lĩnh vực hoạt động hiện tại",
+      "options": [
+        "Công nghệ thông tin / Phần mềm",
+        "Tài chính / Ngân hàng / Kế toán",
+        "Marketing / Truyền thông / Bán hàng",
+        "Thương mại / Bán lẻ / Dịch vụ",
+        "Sản xuất / Kỹ thuật / Logistics",
+        "Giáo dục / Đào tạo",
+        "Y tế / Chăm sóc sức khỏe"
+      ],
+      "weights": [22, 16, 24, 16, 10, 8, 4],
+      "is_checkbox": false
+    },
+    "entry.1795521865": {
+      "comment": "Thâm niên tại công việc hiện tại",
+      "options": [
+        "Dưới 1 năm",
+        "1–<2 năm",
+        "2–<3 năm",
+        "Từ 3 năm trở lên"
+      ],
+      "weights": [36, 34, 20, 10],
+      "is_checkbox": false
+    },
+    "entry.1137202473": {
+      "comment": "Khu vực làm việc chính tại TP.HCM",
+      "options": [
+        "Khu vực trung tâm (Quận 1, 3, 4, 5, 10, Phú Nhuận, Bình Thạnh)",
+        "TP. Thủ Đức",
+        "Các quận nội thành khác (Quận 6, 7, 8, 11, 12, Tân Bình, Tân Phú, Gò Vấp, Bình Tân)",
+        "Các huyện ngoại thành (Bình Chánh, Hóc Môn, Củ Chi, Nhà Bè, Cần Giờ)",
+        "Làm việc hoàn toàn từ xa (đơn vị/công việc đặt tại TP.HCM)"
+      ],
+      "weights": [46, 18, 24, 5, 7],
+      "is_checkbox": false
+    },
+    "entry.1090360456": {
+      "comment": "Cách bố trí công việc hiện tại",
+      "options": [
+        "Chủ yếu trực tiếp",
+        "Kết hợp trực tiếp và từ xa (Hybrid)",
+        "Chủ yếu từ xa"
+      ],
+      "weights": [46, 42, 12],
+      "is_checkbox": false
+    }
+  },
+  "independent_vars": {
+    "FWA": {
+      "name": "Flexible Work Arrangements (Phần 1, thang 1-5)",
+      "entries": [
+        "entry.1769892247",
+        "entry.1858188855",
+        "entry.1089788225",
+        "entry.1298909374",
+        "entry.967501835",
+        "entry.317970370",
+        "entry.1644736426",
+        "entry.1148916288"
+      ],
+      "min_scale": 1,
+      "max_scale": 5,
+      "mean": 3.48,
+      "sd": 0.50,
+      "beta_m": 0.42,
+      "beta_y": 0.0
+    }
+  },
+  "mediator_vars": {
+    "WA": {
+      "name": "Work Autonomy (Phần 2, 9 câu thật bỏ câu bẫy, thang 1-5)",
+      "entries": [
+        "entry.404919702",
+        "entry.1432050740",
+        "entry.1515753619",
+        "entry.1475527157",
+        "entry.1260680312",
+        "entry.980729389",
+        "entry.1418884455",
+        "entry.340252216",
+        "entry.991513993"
+      ],
+      "min_scale": 1,
+      "max_scale": 5,
+      "mean": 3.64,
+      "sd": 0.46,
+      "parents": {
+        "FWA": 0.42
+      }
+    },
+    "WE": {
+      "name": "Work Engagement - UWES-9 (Phần 3, đã chuẩn hóa thang 1-5)",
+      "entries": [
+        "entry.224939866",
+        "entry.1195711554",
+        "entry.1928832162",
+        "entry.848616346",
+        "entry.1924452086",
+        "entry.1440343493",
+        "entry.806040616",
+        "entry.1033743086",
+        "entry.2052873355"
+      ],
+      "min_scale": 1,
+      "max_scale": 5,
+      "mean": 3.58,
+      "sd": 0.46,
+      "parents": {
+        "WA": 0.56
+      }
+    }
+  },
+  "dependent_var": {
+    "JS": {
+      "name": "Job Satisfaction - MOAQ-JSS (Phần 4, thang 1-5, có 1 câu đảo ngược)",
+      "entries": [
+        "entry.888301077",
+        "entry.178956509",
+        "entry.59752101"
+      ],
+      "min_scale": 1,
+      "max_scale": 5,
+      "mean": 3.68,
+      "sd": 0.36,
+      "reverse_entries": [
+        "entry.59752101"
+      ],
+      "parents": {
+        "WA": 0.32,
+        "WE": 0.48
+      }
+    },
+    "IWP": {
+      "name": "Individual Work Performance - IWPQ (Phần 5, đã chuẩn hóa thang 1-5, 4 câu CWB đảo ngược)",
+      "entries": [
+        "entry.1880708741",
+        "entry.1270278345",
+        "entry.934880531",
+        "entry.372805349",
+        "entry.396707045",
+        "entry.376636110",
+        "entry.1251223050",
+        "entry.22674052",
+        "entry.1914720441",
+        "entry.1305066918",
+        "entry.933595874",
+        "entry.2068140046"
+      ],
+      "min_scale": 1,
+      "max_scale": 5,
+      "mean": 3.74,
+      "sd": 0.46,
+      "reverse_entries": [
+        "entry.1914720441",
+        "entry.1305066918",
+        "entry.933595874",
+        "entry.2068140046"
+      ],
+      "parents": {
+        "WE": 0.56
+      }
+    }
+  }
+}
