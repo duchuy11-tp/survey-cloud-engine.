@@ -43,8 +43,10 @@ DEMOGRAPHICS = config.get("demographics", {})
 X_VARS = config.get("independent_vars", {})
 M_VARS = config.get("mediator_vars", {})
 Y_VARS = config.get("dependent_var", {})
+ITEM_LABELS = config.get("item_labels", {})
+SHARED_BASE_SD = float(config.get("shared_base_sd", 0.25))
 
-# Ánh xạ điểm số sang chữ hiển thị trên Form (Mặc định toàn cục, từng biến có thể override bằng min_scale/max_scale)
+# Ánh xạ điểm số sang chữ hiển thị trên Form (Mặc định toàn cục, từng biến/từng câu có thể override)
 LIKERT_LABELS = config.get("likert_labels", {
     "1": "1",
     "2": "2",
@@ -194,7 +196,7 @@ def generate_demographics_payload():
     return demo_payload
 
 # =====================================================================
-# 3. ĐỘNG CƠ TOÁN HỌC LIKERT ĐA TẦNG (HỖ TRỢ ĐA THANG ĐO, ĐẢO MÃ & SEM NỐI TIẾP)
+# 3. ĐỘNG CƠ TOÁN HỌC LIKERT ĐA TẦNG (ĐA THANG ĐO, ĐA NHÃN, ĐẢO MÃ & SEM)
 # =====================================================================
 SCALE_RATIO = SCALE_SPAN / 4.0
 
@@ -212,6 +214,7 @@ AUTO_PROFILES = [
 ]
 
 def extract_var_info(var_data, idx=0, role="x"):
+    default_res_sd = 0.85 if role == "x" else (0.56 if role == "m" else 0.48)
     if role == "y":
         default_prof = {"mean": scale_mean(3.80), "beta_m": 0.0, "beta_y": 1.0, "sd": round(0.46 * np.sqrt(SCALE_RATIO), 3)}
     elif role == "m":
@@ -220,7 +223,7 @@ def extract_var_info(var_data, idx=0, role="x"):
         default_prof = AUTO_PROFILES[idx % len(AUTO_PROFILES)]
 
     if isinstance(var_data, list):
-        return var_data, default_prof["mean"], default_prof["beta_m"], default_prof["beta_y"], default_prof["sd"], MIN_SCALE, MAX_SCALE, set(), None
+        return var_data, default_prof["mean"], default_prof["beta_m"], default_prof["beta_y"], default_prof["sd"], MIN_SCALE, MAX_SCALE, set(), None, None, default_res_sd
     elif isinstance(var_data, dict):
         entries = var_data.get("entries", [])
         v_min = int(var_data.get("min_scale", MIN_SCALE))
@@ -232,13 +235,15 @@ def extract_var_info(var_data, idx=0, role="x"):
         sd = float(var_data.get("sd", default_prof["sd"]))
         rev_entries = set(var_data.get("reverse_entries", []))
         parents = var_data.get("parents", None)
-        return entries, mean, beta_m, beta_y, sd, v_min, v_max, rev_entries, parents
-    return [], scale_mean(3.70), 0.25, 0.22, 0.48, MIN_SCALE, MAX_SCALE, set(), None
+        var_labels = var_data.get("labels", None)
+        residual_sd = float(var_data.get("residual_sd", default_res_sd))
+        return entries, mean, beta_m, beta_y, sd, v_min, v_max, rev_entries, parents, var_labels, residual_sd
+    return [], scale_mean(3.70), 0.25, 0.22, 0.48, MIN_SCALE, MAX_SCALE, set(), None, None, default_res_sd
 
 ITEM_OFFSETS = {}
 for role_key, group in [("x", X_VARS), ("m", M_VARS), ("y", Y_VARS)]:
     for g_idx, (_, g_val) in enumerate(group.items()):
-        entries, _, _, _, _, v_min, v_max, _, _ = extract_var_info(g_val, g_idx, role=role_key)
+        entries, _, _, _, _, v_min, v_max, _, _, _, _ = extract_var_info(g_val, g_idx, role=role_key)
         v_ratio = max(1, v_max - v_min) / 4.0
         for e_idx, entry_id in enumerate(entries):
             ITEM_OFFSETS[entry_id] = ((e_idx % 3) - 1) * 0.13 * np.sqrt(v_ratio)
@@ -247,44 +252,49 @@ def generate_likert_payload():
     likert_payload = {}
     roll = random.random()
 
-    def map_label(score_int, use_global_labels=True):
+    def map_label(score_int, entry_id=None, use_global_labels=True, var_labels=None):
+        key = str(score_int)
+        if entry_id and entry_id in ITEM_LABELS and key in ITEM_LABELS[entry_id]:
+            return ITEM_LABELS[entry_id][key]
+        if var_labels and key in var_labels:
+            return var_labels[key]
         if use_global_labels:
-            return LIKERT_LABELS.get(str(score_int), str(score_int))
-        return str(score_int)
+            return LIKERT_LABELS.get(key, key)
+        return key
 
     # --- TRƯỜNG HỢP 1: DỮ LIỆU RÁC - NGƯỜI ĐIỀN BỪA (1.5%) ---
     if roll < 0.015:
         for role_key, group in [("x", X_VARS), ("m", M_VARS), ("y", Y_VARS)]:
             for i, val in enumerate(group.values()):
-                ents, _, _, _, _, v_min, v_max, _, _ = extract_var_info(val, i, role=role_key)
+                ents, _, _, _, _, v_min, v_max, _, _, var_labels, _ = extract_var_info(val, i, role=role_key)
                 use_lbl = (v_min == MIN_SCALE and v_max == MAX_SCALE)
                 for entry_id in ents:
-                    likert_payload[entry_id] = map_label(random.randint(v_min, v_max), use_lbl)
+                    likert_payload[entry_id] = map_label(random.randint(v_min, v_max), entry_id, use_lbl, var_labels)
         return likert_payload, "RÁC (Điền ngẫu nhiên)"
 
     # --- TRƯỜNG HỢP 2: DỮ LIỆU RÁC - NGƯỜI KHÓ TÍNH / TIÊU CỰC (1.5%) ---
     elif roll < 0.030:
         for role_key, group in [("x", X_VARS), ("m", M_VARS), ("y", Y_VARS)]:
             for i, val in enumerate(group.values()):
-                ents, _, _, _, _, v_min, v_max, _, _ = extract_var_info(val, i, role=role_key)
+                ents, _, _, _, _, v_min, v_max, _, _, var_labels, _ = extract_var_info(val, i, role=role_key)
                 v_span = max(1, v_max - v_min)
                 low_center = v_min + 0.28 * v_span
                 low_cap = max(v_min + 1, int(np.ceil((v_min + v_max) / 2.0)))
                 use_lbl = (v_min == MIN_SCALE and v_max == MAX_SCALE)
                 for entry_id in ents:
                     low_score = int(np.clip(np.round(np.random.normal(low_center, 0.65)), v_min, low_cap))
-                    likert_payload[entry_id] = map_label(low_score, use_lbl)
+                    likert_payload[entry_id] = map_label(low_score, entry_id, use_lbl, var_labels)
         return likert_payload, "RÁC (Điểm thấp/Khó tính)"
 
     # --- TRƯỜNG HỢP 3: DỮ LIỆU CHUẨN MÔ HÌNH ĐA BIẾN / SEM NỐI TIẾP (97%) ---
-    shared_base = np.random.normal(0, 0.25)
+    shared_base = np.random.normal(0, SHARED_BASE_SD)
     all_latents = {}
     effect_on_m = 0.0
     effect_on_y = 0.0
     num_x = max(1, len(X_VARS))
     scale_factor = 1.0 / np.sqrt(num_x / 3.0)
 
-    def fill_var_entries(entries, target_mean, latent_val, noise_sd, v_min, v_max, rev_entries):
+    def fill_var_entries(entries, target_mean, latent_val, noise_sd, v_min, v_max, rev_entries, var_labels):
         v_ratio = max(1, v_max - v_min) / 4.0
         l_boost = np.sqrt(v_ratio)
         use_lbl = (v_min == MIN_SCALE and v_max == MAX_SCALE)
@@ -296,41 +306,41 @@ def generate_likert_payload():
             final_score = int(np.clip(np.round(raw_score), v_min, v_max))
             if entry_id in rev_entries:
                 final_score = v_min + v_max - final_score
-            likert_payload[entry_id] = map_label(final_score, use_lbl)
+            likert_payload[entry_id] = map_label(final_score, entry_id, use_lbl, var_labels)
 
     # 3.1. Sinh nhân tố tiềm ẩn và điểm cho các biến độc lập X
     for idx, (x_code, x_val) in enumerate(X_VARS.items()):
-        entries, target_mean, beta_m, beta_y, noise_sd, v_min, v_max, rev_entries, _ = extract_var_info(x_val, idx, role="x")
-        lat_x = 0.35 * shared_base + np.random.normal(0, 0.85)
+        entries, target_mean, beta_m, beta_y, noise_sd, v_min, v_max, rev_entries, _, var_labels, res_sd = extract_var_info(x_val, idx, role="x")
+        lat_x = 0.35 * shared_base + np.random.normal(0, res_sd)
         all_latents[x_code] = lat_x
         effect_on_m += beta_m * scale_factor * lat_x
         effect_on_y += beta_y * scale_factor * lat_x
-        fill_var_entries(entries, target_mean, lat_x, noise_sd, v_min, v_max, rev_entries)
+        fill_var_entries(entries, target_mean, lat_x, noise_sd, v_min, v_max, rev_entries, var_labels)
 
     # 3.2. Sinh điểm cho biến trung gian M (Hỗ trợ cả song song lẫn nối tiếp M1 -> M2 qua "parents")
     num_m = max(1, len(M_VARS))
     m_scale = 1.0 / np.sqrt(num_m)
     for idx, (m_code, m_val) in enumerate(M_VARS.items()):
-        entries, target_mean, _, beta_m_to_y, noise_sd, v_min, v_max, rev_entries, parents = extract_var_info(m_val, idx, role="m")
+        entries, target_mean, _, beta_m_to_y, noise_sd, v_min, v_max, rev_entries, parents, var_labels, res_sd = extract_var_info(m_val, idx, role="m")
         if parents:
             parent_eff = sum(float(w) * all_latents.get(p_code, 0.0) for p_code, w in parents.items())
-            lat_m = parent_eff + np.random.normal(0, 0.56)
+            lat_m = parent_eff + np.random.normal(0, res_sd)
         else:
-            lat_m = effect_on_m + np.random.normal(0, 0.56)
+            lat_m = effect_on_m + np.random.normal(0, res_sd)
             effect_on_y += beta_m_to_y * m_scale * lat_m
         all_latents[m_code] = lat_m
-        fill_var_entries(entries, target_mean, lat_m, noise_sd, v_min, v_max, rev_entries)
+        fill_var_entries(entries, target_mean, lat_m, noise_sd, v_min, v_max, rev_entries, var_labels)
 
-    # 3.3. Sinh điểm cho các biến phụ thuộc Y (Hỗ trợ "parents" riêng cho từng Y như JS vs IWP)
+    # 3.3. Sinh điểm cho các biến phụ thuộc Y (Hỗ trợ "parents" riêng cho từng Y)
     shared_y = effect_on_y + np.random.normal(0, 0.48)
     for idx, (y_code, y_val) in enumerate(Y_VARS.items()):
-        entries, target_mean, _, _, noise_sd, v_min, v_max, rev_entries, parents = extract_var_info(y_val, idx, role="y")
+        entries, target_mean, _, _, noise_sd, v_min, v_max, rev_entries, parents, var_labels, res_sd = extract_var_info(y_val, idx, role="y")
         if parents:
             parent_eff = sum(float(w) * all_latents.get(p_code, 0.0) for p_code, w in parents.items())
-            lat_y = parent_eff + np.random.normal(0, 0.48)
+            lat_y = parent_eff + np.random.normal(0, res_sd)
         else:
             lat_y = shared_y
-        fill_var_entries(entries, target_mean, lat_y, noise_sd, v_min, v_max, rev_entries)
+        fill_var_entries(entries, target_mean, lat_y, noise_sd, v_min, v_max, rev_entries, var_labels)
 
     return likert_payload, "CHUẨN"
 
