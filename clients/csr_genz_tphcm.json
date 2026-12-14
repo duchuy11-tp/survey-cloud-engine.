@@ -1,0 +1,234 @@
+{
+  "client_name": "CSR_GenZ_Sales_Marketing_TPHCM",
+  "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScup2_IuiORAgIRU45Z4h9AlwvRyXALQon0gHcj3r9rnj-jSw/viewform",
+  "page_history": "0,1,2,3,4",
+  "shared_base_sd": 0.10,
+  "likert_labels": {
+    "1": "Hoàn toàn không đồng ý",
+    "2": "Không đồng ý",
+    "3": "Hơi không đồng ý",
+    "4": "Trung lập",
+    "5": "Hơi đồng ý",
+    "6": "Đồng ý",
+    "7": "Hoàn toàn đồng ý"
+  },
+  "item_labels": {
+    "entry.85314136": {
+      "1": "Không bao giờ",
+      "2": "Rất hiếm khi",
+      "3": "Hiếm khi",
+      "4": "Thỉnh thoảng",
+      "5": "Thường xuyên",
+      "6": "Rất thường xuyên",
+      "7": "Luôn luôn"
+    },
+    "entry.11769532": {
+      "1": "Rất hài lòng",
+      "2": "Hài lòng",
+      "3": "Hơi hài lòng",
+      "4": "Trung lập",
+      "5": "Hơi không hài lòng",
+      "6": "Không hài lòng",
+      "7": "Hoàn toàn không hài lòng"
+    },
+    "entry.137480967": {
+      "1": "Không bao giờ",
+      "2": "Rất hiếm khi",
+      "3": "Hiếm khi",
+      "4": "Thỉnh thoảng",
+      "5": "Thường xuyên",
+      "6": "Rất thường xuyên",
+      "7": "Luôn luôn"
+    },
+    "entry.937054896": {
+      "1": "Không bao giờ",
+      "2": "Rất hiếm khi",
+      "3": "Hiếm khi",
+      "4": "Thỉnh thoảng",
+      "5": "Thường xuyên",
+      "6": "Rất thường xuyên",
+      "7": "Luôn luôn"
+    },
+    "entry.807801417": {
+      "1": "Hoàn toàn không có khả năng",
+      "2": "Ít có khả năng",
+      "3": "Hơi ít có khả năng",
+      "4": "Không chắc chắn",
+      "5": "Hơi có khả năng",
+      "6": "Có khả năng",
+      "7": "Rất có khả năng"
+    },
+    "entry.928517582": {
+      "1": "Luôn luôn",
+      "2": "Rất thường xuyên",
+      "3": "Thường xuyên",
+      "4": "Thỉnh thoảng",
+      "5": "Hiếm khi",
+      "6": "Rất hiếm khi",
+      "7": "Không bao giờ"
+    }
+  },
+  "demographics": {
+    "entry.769212655": {
+      "options": ["Có, tôi đồng ý tham gia khảo sát."],
+      "weights": [100]
+    },
+    "entry.84165068": {
+      "options": ["Có"],
+      "weights": [100]
+    },
+    "entry.1832506648": {
+      "options": ["Có"],
+      "weights": [100]
+    },
+    "entry.1092952266": {
+      "options": ["Nam", "Nữ"],
+      "weights": [45, 55]
+    },
+    "entry.739443062": {
+      "options": ["18 - 23", "24 - 29"],
+      "weights": [48, 52]
+    },
+    "entry.2094451283": {
+      "options": [
+        "Trung học phổ thông",
+        "Trung cấp/Cao đẳng",
+        "Cử nhân đại học",
+        "Sau đại học"
+      ],
+      "weights": [6, 12, 72, 10]
+    },
+    "entry.1553148187": {
+      "options": [
+        "Dưới 5 triệu đồng",
+        "Từ 5 đến dưới 10 triệu đồng",
+        "Từ 10 đến dưới 20 triệu đồng",
+        "Từ 20 triệu đồng trở lên"
+      ],
+      "weights": [14, 42, 34, 10]
+    },
+    "entry.197073275": {
+      "options": ["", "", "", "", "", "", "Không có ạ", "Không"],
+      "weights": [1, 1, 1, 1, 1, 1, 1, 1]
+    }
+  },
+  "independent_vars": {
+    "CSR": {
+      "entries": [
+        "entry.791745332",
+        "entry.1671977248",
+        "entry.1137139780",
+        "entry.653292559",
+        "entry.339968371",
+        "entry.1966988139",
+        "entry.238987982",
+        "entry.168660933"
+      ],
+      "mean": 5.05,
+      "sd": 0.62,
+      "residual_sd": 0.90,
+      "beta_m": 0.0,
+      "beta_y": 0.0
+    }
+  },
+  "mediator_vars": {
+    "PO": {
+      "entries": [
+        "entry.956739845",
+        "entry.480469520",
+        "entry.787185240"
+      ],
+      "mean": 4.95,
+      "sd": 0.56,
+      "residual_sd": 0.72,
+      "parents": {
+        "CSR": 0.55
+      }
+    },
+    "ET": {
+      "entries": [
+        "entry.1868335197",
+        "entry.1302900811",
+        "entry.138795336",
+        "entry.2088935707"
+      ],
+      "mean": 5.00,
+      "sd": 0.58,
+      "residual_sd": 0.70,
+      "parents": {
+        "CSR": 0.58
+      }
+    },
+    "Vigour": {
+      "entries": [
+        "entry.1103729389",
+        "entry.776226176",
+        "entry.823245870",
+        "entry.888485104",
+        "entry.205975165",
+        "entry.351026559",
+        "entry.1481645"
+      ],
+      "mean": 5.10,
+      "sd": 0.58,
+      "residual_sd": 0.52,
+      "parents": {
+        "PO": 0.42,
+        "ET": 0.46
+      }
+    },
+    "Dedication": {
+      "entries": [
+        "entry.942977168",
+        "entry.2079947933",
+        "entry.964536923",
+        "entry.511208456",
+        "entry.1739276433",
+        "entry.1161283081"
+      ],
+      "mean": 5.18,
+      "sd": 0.58,
+      "residual_sd": 0.50,
+      "parents": {
+        "PO": 0.40,
+        "ET": 0.48
+      }
+    },
+    "Absorption": {
+      "entries": [
+        "entry.246787024",
+        "entry.203433262",
+        "entry.1477407347",
+        "entry.1162375379",
+        "entry.83913718"
+      ],
+      "mean": 4.98,
+      "sd": 0.58,
+      "residual_sd": 0.52,
+      "parents": {
+        "PO": 0.38,
+        "ET": 0.44
+      }
+    }
+  },
+  "dependent_var": {
+    "TI": {
+      "entries": [
+        "entry.85314136",
+        "entry.11769532",
+        "entry.137480967",
+        "entry.937054896",
+        "entry.807801417",
+        "entry.928517582"
+      ],
+      "mean": 3.85,
+      "sd": 0.62,
+      "residual_sd": 0.72,
+      "parents": {
+        "Vigour": -0.26,
+        "Dedication": -0.30,
+        "Absorption": -0.25
+      }
+    }
+  }
+}
