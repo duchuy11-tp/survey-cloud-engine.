@@ -1,0 +1,102 @@
+{
+  "client_name": "SERVQUAL_Concentrix_50",
+  "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSdihS2tp_a9npVQFknc7lFevANiICfxC5UBDecaF4UhUnUMgQ/viewform",
+  "page_history": "0,1,2,3,4,5",
+  "shared_base_sd": 0.15,
+  "likert_labels": {
+    "1": "1 - Hoàn toàn không đồng ý",
+    "2": "2 - Không đồng ý",
+    "3": "3 - Bình thường",
+    "4": "4 - Đồng ý",
+    "5": "5 - Hoàn toàn đồng ý"
+  },
+  "demographics": {
+    "entry.1083107587": {
+      "options": [
+        "Nhân viên tuyến đầu",
+        "Trưởng nhóm",
+        "Nhân sự bộ phận Training & Quality"
+      ],
+      "weights": [76, 14, 10]
+    },
+    "entry.1092005366": {
+      "options": [
+        "Dưới 3 tháng",
+        "Từ 3 đến 12 tháng",
+        "Trên 12 tháng"
+      ],
+      "weights": [22, 48, 30]
+    }
+  },
+  "independent_vars": {
+    "TC_SuTinCay": {
+      "entries": [
+        "entry.1586948538",
+        "entry.1119385019",
+        "entry.1062075261",
+        "entry.339064306",
+        "entry.664722775"
+      ],
+      "mean": 3.86,
+      "sd": 0.36,
+      "residual_sd": 0.54,
+      "beta_m": 0.0,
+      "beta_y": 0.0
+    },
+    "DU_SuDapUng": {
+      "entries": [
+        "entry.611666337",
+        "entry.55889984",
+        "entry.438833649",
+        "entry.1845956489"
+      ],
+      "mean": 3.59,
+      "sd": 0.42,
+      "residual_sd": 0.62,
+      "beta_m": 0.0,
+      "beta_y": 0.0
+    },
+    "NL_NangLucPhucVu": {
+      "entries": [
+        "entry.621221903",
+        "entry.752193368",
+        "entry.590821187",
+        "entry.1704192445"
+      ],
+      "mean": 3.97,
+      "sd": 0.32,
+      "residual_sd": 0.50,
+      "beta_m": 0.0,
+      "beta_y": 0.0
+    },
+    "DC_SuDongCam": {
+      "entries": [
+        "entry.501006690",
+        "entry.1220475675",
+        "entry.1272627296",
+        "entry.27466543",
+        "entry.1329526392"
+      ],
+      "mean": 3.54,
+      "sd": 0.46,
+      "residual_sd": 0.68,
+      "beta_m": 0.0,
+      "beta_y": 0.0
+    },
+    "HH_PhuongTienHuuHinh": {
+      "entries": [
+        "entry.645766737",
+        "entry.1798791065",
+        "entry.588855576",
+        "entry.164353073"
+      ],
+      "mean": 4.12,
+      "sd": 0.28,
+      "residual_sd": 0.44,
+      "beta_m": 0.0,
+      "beta_y": 0.0
+    }
+  },
+  "mediator_vars": {},
+  "dependent_var": {}
+}
