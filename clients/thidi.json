@@ -1,0 +1,164 @@
+{
+  "client_name": "ThuyDuy_PhuKienIn3D_TPHCM",
+  "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSeGy0J4GL3NJmkaSSMLqtlr9Jelfqb2EsWVkd0EAOf228jpFQ/viewform",
+  "page_history": "0,1,2,3",
+  "shared_base_sd": 0.22,
+  "likert_labels": {
+    "1": "1",
+    "2": "2",
+    "3": "3",
+    "4": "4",
+    "5": "5"
+  },
+  "demographics": {
+    "entry.473220968": {
+      "options": ["nam", "Nữ", "khác"],
+      "weights": [24, 74, 2]
+    },
+    "entry.1442183394": {
+      "options": [
+        "Dưới 18 tuổi",
+        "Từ 18 đến 24 tuổi",
+        "Từ 25 đến 34 tuổi"
+      ],
+      "weights": [8, 68, 24]
+    },
+    "entry.374431962": {
+      "is_checkbox": true,
+      "max_select": 3,
+      "options": [
+        "Coquette ( Nữ tính, nhẹ nhàng)",
+        "Y2K ( Trẻ trung, năng động, bắt trend )",
+        "Tối giản",
+        "Cá tính, phá cách"
+      ],
+      "weights": [33, 33, 22, 12]
+    },
+    "entry.60365478": {
+      "options": [
+        "Học sinh / Sinh viên",
+        "Nhân viên văn phòng",
+        "Người làm công việc sáng tạo/ Nghệ Thuật/ Tự do",
+        "Tùy chọn 4"
+      ],
+      "weights": [62, 24, 14, 0]
+    },
+    "entry.1660273574": {
+      "options": [
+        "Rất thường xuyên (1-2 lần/tháng)",
+        "Thỉnh thoảng (vài tháng/lần hoặc khi có dịp đặc biệt)",
+        "Hiếm khi mua",
+        "Chưa từng mua"
+      ],
+      "weights": [30, 48, 18, 4]
+    },
+    "entry.1813979036": {
+      "options": [
+        "Dòng 1: Trâm cài tóc & Cài tóc nghệ thuật (Trâm hình cáo, hình rồng điêu khắc,  có tua rua/phụ kiện đi kèm – Giá dự kiến: 50.000đ – 150.000đ)",
+        "Dòng 2: Phụ kiện Charm đa năng (Charm gắn dép tổ ong/dép sục, charm nơ 3D treo túi xách, charm kết hợp cuốn dây nghe nhạc/dây sạc – Giá dự kiến: 20.000đ – 60.000đ)",
+        "Quan tâm và sẵn sàng mua cả hai dòng sản phẩm (để phối đồ hoặc làm quà tặng)",
+        "Chưa có nhu cầu với cả hai dòng sản phẩm trên"
+      ],
+      "weights": [24, 36, 34, 6]
+    },
+    "entry.854086554": {
+      "options": [
+        "Đã từng sử dụng",
+        "Đã từng nhìn thấy nhưng chưa sử dụng",
+        "Chưa từng nhìn thấy hoặc sử dụng"
+      ],
+      "weights": [16, 54, 30]
+    },
+    "entry.1535176294": {
+      "is_checkbox": true,
+      "max_select": 2,
+      "options": [
+        "Trâm điêu khắc linh vật cách điệu (hình cáo, hồ ly) mã MS03",
+        "Trâm , Cài tóc hoạt hình linh vật rồng con ( phụ kiện rủ dây tua rua hình đuôi rồng) mã MS01",
+        "Trâm cài tóc ngầu hình đầu lâu chim + trâm xương in 3D (MS05)",
+        "Trâm cài tóc rồng in 3D (không kèm phụ kiện) MS04",
+        "Trâm cài tóc dễ thương gấu Totoro in 3D (MS02)"
+      ],
+      "weights": [32, 24, 12, 10, 22]
+    },
+    "entry.368987326": {
+      "is_checkbox": true,
+      "max_select": 2,
+      "options": [
+        "Charm gắn dép tổ ong / dép sục( biểu tượng vui nhộn, mang ảnh truyền thống) (MS06)",
+        "Charm hình nơ 3D ( móc treo túi tote, balo)  (MS10)",
+        "Charm tích hợp công năng \"2 trong 1\" (vừa trang trí túi vừa cuốn gọn dây tai nghe / dây sạc) (MS07)",
+        "Charm túi hình sao đính đá in 3D (MS08)",
+        "charm lược + charm trái tim kết hợp với hương 3D (MS09)"
+      ],
+      "weights": [16, 27, 33, 12, 12]
+    },
+    "entry.286435507": {
+      "options": [
+        "1.Kiểu dáng (độc đáo, điêu khắc nổi khối, đường nét tinh xảo)",
+        "2.Màu sắc (phối màu đa lớp, chuyển sắc gradient, màu pastel/ánh kim)",
+        "3.Chất liệu & Bề mặt (bề mặt láng mịn phủ bóng, hiệu ứng bóng lụa hoặc giữ vân lớp in công nghệ)"
+      ],
+      "weights": [44, 22, 34]
+    },
+    "entry.1455188184": {
+      "is_checkbox": true,
+      "max_select": 2,
+      "options": [
+        "Sàn thương mại điện tử (Shopee,TikTok Shop)",
+        "Mạng xã hội (Instagram, Facebook) qua hình thức nhắn tin đặt thiết kế riêng",
+        "Gian hàng pop-up / Hội chợ cuối tuần (flea market) tại TP.HCM để xem trực tiếp chất liệu",
+        "Mua trực tiếp tại các cửa hàng phụ kiện / local brands liên kết"
+      ],
+      "weights": [38, 18, 30, 14]
+    },
+    "entry.720638474": {
+      "options": [
+        "Lo ngại độ bền cơ học (dễ gãy khi rơi rớt hoặc va đập mạnh)",
+        "Lo ngại bề mặt nhựa trông thô, không tinh xảo như hình ảnh quảng cáo",
+        "Thời gian chờ in và hoàn thiện đơn hàng cá nhân hóa hơi lâu",
+        "Chưa quen thuộc với khái niệm phụ kiện thời trang làm từ công nghệ in 3D"
+      ],
+      "weights": [36, 34, 18, 12]
+    }
+  },
+  "independent_vars": {
+    "TM": {
+      "entries": ["entry.235221561", "entry.1344190223"],
+      "mean": 4.40,
+      "sd": 0.44,
+      "beta_y": 0.28
+    },
+    "CN": {
+      "entries": ["entry.633943426", "entry.1216212755"],
+      "mean": 4.48,
+      "sd": 0.42,
+      "beta_y": 0.30
+    },
+    "VL": {
+      "entries": ["entry.1857528889", "entry.1427593795"],
+      "mean": 4.22,
+      "sd": 0.46,
+      "beta_y": 0.22
+    },
+    "UD": {
+      "entries": ["entry.891715161", "entry.325386964"],
+      "mean": 4.46,
+      "sd": 0.42,
+      "beta_y": 0.28
+    },
+    "CP": {
+      "entries": ["entry.2081907324", "entry.523609508"],
+      "mean": 4.35,
+      "sd": 0.44,
+      "beta_y": 0.25
+    }
+  },
+  "dependent_var": {
+    "NC": {
+      "entries": ["entry.385994778", "entry.1346956042"],
+      "mean": 4.25,
+      "sd": 0.42
+    }
+  }
+}
