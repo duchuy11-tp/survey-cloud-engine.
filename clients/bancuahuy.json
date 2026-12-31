@@ -1,0 +1,225 @@
+{
+  "client_name": "GenAI_Sales_Marketing_TPHCM_300",
+  "form_url": "https://docs.google.com/forms/d/e/1FAIpQLSfqMLPaF4KvVBRxBXAutonlO5UJtKhWITP1gUJpJc7vGKxaUg/viewform",
+  "page_history": "0,1,2,3,4,5",
+  "shared_base_sd": 0.08,
+  "likert_labels": {
+    "1": "Hoàn toàn không đồng ý",
+    "2": "Không đồng ý",
+    "3": "Trung lập",
+    "4": "Đồng ý",
+    "5": "Hoàn toàn đồng ý"
+  },
+  "demographics": {
+    "entry.1988488445": {
+      "options": ["Có"],
+      "weights": [100]
+    },
+    "entry.1591885757": {
+      "options": [
+        "Sales (Kinh doanh/Bán hàng)",
+        "Marketing (Tiếp thị)"
+      ],
+      "weights": [46, 54]
+    },
+    "entry.765163182": {
+      "options": ["Có, đã từng"],
+      "weights": [100]
+    },
+    "entry.48029351": {
+      "options": ["Nam", "Nữ", "Khác", "Không muốn trả lời"],
+      "weights": [44, 52, 2, 2]
+    },
+    "entry.153140005": {
+      "options": [
+        "Dưới 22 tuổi",
+        "Từ 22 đến 25 tuổi",
+        "Từ 26 đến 30 tuổi",
+        "Từ 31 đến  35 tuổi",
+        "Từ 36 tuổi trở lên"
+      ],
+      "weights": [10, 38, 32, 14, 6]
+    },
+    "entry.1816531648": {
+      "options": [
+        "Trung học phổ thông",
+        "Cao đẳng",
+        "Đại học",
+        "Sau đại học",
+        "Khác"
+      ],
+      "weights": [2, 10, 74, 12, 2]
+    },
+    "entry.1130419532": {
+      "options": [
+        "Nhân viên",
+        "Chuyên viên",
+        "Trưởng nhóm / Giám sát",
+        "Quản lý",
+        "Giám đốc",
+        "Khác"
+      ],
+      "weights": [42, 34, 13, 8, 2, 1]
+    },
+    "entry.1620509343": {
+      "options": [
+        "Dưới 1 năm",
+        "Từ 1 đến dưới 3 năm",
+        "Từ 3 đến dưới 5 năm",
+        "Từ 5 đến dưới 10 năm",
+        "Từ 10 năm trở lên"
+      ],
+      "weights": [18, 36, 26, 14, 6]
+    },
+    "entry.940547976": {
+      "options": [
+        "Dưới 10 nhân viên",
+        "Từ 10 đến 49 nhân viên",
+        "Từ 50 đến 199 nhân viên",
+        "Từ 200 đến 499 nhân viên",
+        "Từ 500 nhân viên trở lên"
+      ],
+      "weights": [8, 24, 30, 20, 18]
+    },
+    "entry.1539425055": {
+      "options": [
+        "Thương mại / Bán lẻ",
+        "Công nghệ thông tin",
+        "Tài chính / Ngân hàng / Bảo hiểm",
+        "Sản xuất",
+        "Giáo dục / Đào tạo",
+        "Bất động sản",
+        "Dịch vụ",
+        "Khác"
+      ],
+      "weights": [20, 22, 12, 8, 8, 8, 18, 4]
+    }
+  },
+  "independent_vars": {
+    "PU": {
+      "entries": [
+        "entry.1605238048",
+        "entry.388228728",
+        "entry.756394394",
+        "entry.733446782"
+      ],
+      "mean": 4.00,
+      "sd": 0.48,
+      "residual_sd": 0.90,
+      "beta_m": 0.0,
+      "beta_y": 0.0
+    },
+    "PEOU": {
+      "entries": [
+        "entry.164059509",
+        "entry.944979970",
+        "entry.905955221",
+        "entry.178502581"
+      ],
+      "mean": 3.82,
+      "sd": 0.50,
+      "residual_sd": 0.90,
+      "beta_m": 0.0,
+      "beta_y": 0.0
+    },
+    "SI": {
+      "entries": [
+        "entry.1266185088",
+        "entry.476003486",
+        "entry.384502002"
+      ],
+      "mean": 3.68,
+      "sd": 0.46,
+      "residual_sd": 0.90,
+      "beta_m": 0.0,
+      "beta_y": 0.0
+    },
+    "FC": {
+      "entries": [
+        "entry.1202108958",
+        "entry.543860767",
+        "entry.2034256468",
+        "entry.679224637"
+      ],
+      "mean": 3.74,
+      "sd": 0.50,
+      "residual_sd": 0.90,
+      "beta_m": 0.0,
+      "beta_y": 0.0
+    },
+    "EC": {
+      "entries": [
+        "entry.1837154687",
+        "entry.197761795",
+        "entry.1226192458",
+        "entry.2062484986"
+      ],
+      "mean": 3.25,
+      "sd": 0.50,
+      "residual_sd": 0.90,
+      "beta_m": 0.0,
+      "beta_y": 0.0
+    },
+    "PI": {
+      "entries": [
+        "entry.805196118",
+        "entry.741302891",
+        "entry.1792012612",
+        "entry.2070474673"
+      ],
+      "reverse_entries": ["entry.1792012612"],
+      "mean": 3.65,
+      "sd": 0.48,
+      "residual_sd": 0.90,
+      "beta_m": 0.0,
+      "beta_y": 0.0
+    },
+    "PA": {
+      "entries": [
+        "entry.583854207",
+        "entry.622662475",
+        "entry.406452249"
+      ],
+      "mean": 3.92,
+      "sd": 0.46,
+      "residual_sd": 0.90,
+      "beta_m": 0.0,
+      "beta_y": 0.0
+    }
+  },
+  "mediator_vars": {
+    "IU": {
+      "entries": [
+        "entry.48582609",
+        "entry.1240759081",
+        "entry.1106160989"
+      ],
+      "mean": 3.88,
+      "sd": 0.44,
+      "residual_sd": 0.58,
+      "parents": {
+        "PU": 0.36,
+        "PEOU": 0.30,
+        "SI": 0.28,
+        "FC": 0.27,
+        "EC": -0.32
+      }
+    }
+  },
+  "dependent_var": {
+    "AU": {
+      "entries": [
+        "entry.2133206375",
+        "entry.1495428751",
+        "entry.1483785267",
+        "entry.2140373550"
+      ],
+      "mean": 3.76,
+      "sd": 0.48,
+      "residual_sd": 0.64,
+      "parents": {
+        "IU": 0.66
+      }
+    }
+  }
+}
